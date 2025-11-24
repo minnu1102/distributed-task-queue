@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+redis
+rq
+pydantic
+requests
+pytest
+httpx
